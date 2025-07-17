@@ -4,49 +4,40 @@
 cmake -B build
 ```
 
-```
--- The Fortran compiler identification is LLVMFlang 20.1.8
--- Check for working Fortran compiler: C:/msys64/ucrt64/bin/flang.exe - skipped
--- Performing Test f03abstract
--- Performing Test f03abstract - Success
--- Performing Test f03charalloc
--- Performing Test f03charalloc - Success
--- Performing Test f03ieee
--- Performing Test f03ieee - Success
--- Performing Test f03utf8
--- Performing Test f03utf8 - Success
--- Performing Test f03selectType
--- Performing Test f03selectType - Success
--- Performing Test f08contig
--- Performing Test f08contig - Success
--- Performing Test f08execute
--- Performing Test f08execute - Success
--- Performing Test f08kind
--- Performing Test f08kind - Failed
--- Performing Test f18abstract
--- Performing Test f18abstract - Success
--- Performing Test f18assumed_rank
--- Performing Test f18assumed_rank - Success
--- Performing Test f18prop
--- Performing Test f18prop - Success
--- Performing Test f18random
--- Performing Test f18random - Success
--- Performing Test f2018rank
--- Performing Test f2018rank - Success
--- Performing Test f2023rank_integer
--- Performing Test f2023rank_integer - Failed
--- Performing Test f2023ternary
--- Performing Test f2023ternary - Failed
--- Performing Test f2023tokenize
--- Performing Test f2023tokenize - Failed
--- Performing Test f2023real16
--- Performing Test f2023real16 - Success
--- Performing Test long_line
--- Performing Test long_line - Success
--- Performing Test module_63char
--- Performing Test module_63char - Failed
--- Performing Test variable_63char
--- Performing Test variable_63char - Success
--- Performing Test submodule_63char
--- Performing Test submodule_63char - Failed
+```json
+{
+  "compiler" : 
+  {
+    "flags" : "",
+    "sysroot" : "",
+    "system" : "Windows",
+    "system_version" : "10.0.26100",
+    "target" : "AMD64",
+    "vendor" : "LLVMFlang",
+    "version" : "20.1.8"
+  },
+  "f03abstract" : true,
+  "f03character_allocatable" : true,
+  "f03ieee" : false,
+  "f03selectType" : true,
+  "f03utf8" : true,
+  "f08contig" : true,
+  "f08execute" : true,
+  "f08kind" : false,
+  "f18abstract" : true,
+  "f18assumed_rank" : true,
+  "f18prop" : true,
+  "f18random" : true,
+  "f2023array_multiple_subscript" : false,
+  "f2023character_allocatable" : false,
+  "f2023classof" : false,
+  "f2023enum" : false,
+  "f2023enumeration" : false,
+  "f2023rank_integer" : false,
+  "f2023real16" : true,
+  "f2023selected_logical_kind" : true,
+  "f2023simple_procedure" : false,
+  "f2023ternary" : false,
+  "f2023tokenize" : false
+}
 ```
