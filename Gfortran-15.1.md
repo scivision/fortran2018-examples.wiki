@@ -19,7 +19,7 @@ cmake -Bbuild
   "f18random" : true,
   "f2023rank_integer" : false,
   "f2023real16" : true,
-  "f2023selected_logical_kind" : false,
+  "f2023selected_logical_kind" : true,
   "f2023ternary" : false,
   "f2023tokenize" : false
 ```
