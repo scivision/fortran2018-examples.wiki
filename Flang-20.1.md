@@ -9,10 +9,6 @@ cmake -B build
   "compiler" : 
   {
     "flags" : "",
-    "sysroot" : "",
-    "system" : "Windows",
-    "system_version" : "10.0.26100",
-    "target" : "AMD64",
     "vendor" : "LLVMFlang",
     "version" : "20.1.8"
   },
@@ -38,6 +34,13 @@ cmake -B build
   "f2023selected_logical_kind" : true,
   "f2023simple_procedure" : false,
   "f2023ternary" : false,
-  "f2023tokenize" : false
+  "f2023tokenize" : false,
+  "platform" : 
+  {
+    "sysroot" : "",
+    "system" : "Windows",
+    "system_version" : "10.0.26100",
+    "target_arch" : "AMD64"
+  }
 }
 ```
