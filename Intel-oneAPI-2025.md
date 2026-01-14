@@ -31,7 +31,7 @@ cmake -Bbuild
   "f2023classof" : false,
   "f2023enum" : false,
   "f2023enumeration" : false,
-  "f2023rank_integer" : false,
+  "f2023rank_integer" : true,
   "f2023real16" : true,
   "f2023selected_logical_kind" : true,
   "f2023simple_procedure" : false,
